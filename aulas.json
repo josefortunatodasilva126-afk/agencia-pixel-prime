@@ -1,0 +1,23 @@
+[
+  {
+    "nivel": "Beginner - Do Zero",
+    "descricao": "Para quem nunca falou inglês. Vocabulário, pronúncia e frases do dia a dia.",
+    "preco": 5000,
+    "horario": "Horário ajustavel",
+    "local": "Online"
+  },
+  {
+    "nivel": "Intermediate - Conversação",
+    "descricao": "Para quem já entende mas trava ao falar. Foco 100% em falar e perder o medo.",
+    "preco": 15000,
+    "horario": "Horário ajustavel",
+    "local": "Online"
+  },
+  {
+    "nivel": "Aula Experimental",
+    "descricao": "1 aula de 1h para conheceres o método. Valor descontado na mensalidade se continuares.",
+    "preco": 2000,
+    "horario": "Horário ajustavel",
+    "local": "Online"
+  }
+]
